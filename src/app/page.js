@@ -16,9 +16,10 @@ export default function Home() {
       {/* Sticky/Fixed Navbar */}
       <Navbar />
 
-      {/* Part 1: Hero Section */}
+      {/* Hero Section */}
       <Hero />
 
+      {/* About Section */}
       <About />
 
       <Skills />

@@ -8,7 +8,7 @@ import { User } from "lucide-react";
   - Developer photo positioned IN FRONT (z-10), popping outside the circle frame
   - Exactly matching screenshot layout
 */
-const PROFILE_IMAGE_URL = "";
+const PROFILE_IMAGE_URL = "/images/p4.png";
 
 export default function ProfileImage({
   customSrc = PROFILE_IMAGE_URL,
@@ -25,7 +25,7 @@ export default function ProfileImage({
 
   return (
     <div
-      className={`relative flex aspect-square w-full max-w-[460px] select-none items-center justify-center mx-auto my-auto ${className}`}
+      className={`relative flex aspect-square w-full max-w-[600px] select-none items-center justify-center mx-auto my-auto ${className}`}
     >
       {/* 1. SOFT AMBIENT GLOW BACKDROP (BEHIND CIRCLE) */}
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[75%] h-[75%] rounded-full bg-gradient-to-tr from-cyan-500/30 via-blue-600/20 to-purple-600/35 blur-3xl pointer-events-none z-0" />

@@ -40,13 +40,13 @@ export default function Hero() {
 
   const stats = [
     {
-      value: "2",
+      value: "1+",
       label: "Years of Learning",
       icon: Rocket,
       accent: "purple",
     },
     {
-      value: "10+",
+      value: "6+",
       label: "Projects Completed",
       icon: Folder,
       accent: "cyan",
@@ -84,7 +84,7 @@ export default function Hero() {
   return (
     <section
       id="home"
-      className="relative pt-32 pb-16 lg:pt-40 lg:pb-24 overflow-hidden"
+      className="relative w-full min-h-screen pt-32 pb-32 lg:pt-40 lg:pb-40 overflow-hidden flex flex-col justify-center"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         {/* Two-Column Hero Grid */}
@@ -146,7 +146,9 @@ export default function Hero() {
 
           {/* Right Column: Profile Image Visual */}
           <div className="hero-reveal lg:col-span-6 flex justify-center lg:justify-end [animation-delay:150ms]">
-            <ProfileImage className="hero-float" />
+            <div className="w-full max-w-[630px]">
+              <ProfileImage className="hero-float" />
+            </div>
           </div>
         </div>
 

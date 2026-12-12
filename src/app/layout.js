@@ -1,4 +1,5 @@
 import './globals.css';
+import Splash from '@/components/portfolio/Splash';
 
 export const metadata = {
   title: 'Usama Javed | MERN Stack Developer Portfolio',
@@ -17,6 +18,7 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en" className="dark">
       <body className="bg-[#050505] text-white antialiased min-h-screen selection:bg-cyan-500/30 selection:text-white">
+        <Splash />
         {children}
       </body>
     </html>
